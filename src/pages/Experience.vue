@@ -79,6 +79,25 @@
         </a>
       </article>
 
+      <article class="cert-card" id="cisco-certificate">
+        <h4 class="card-title sub">{{ $t('experience_page.cisco_title') }}</h4>
+        <p class="issuer">{{ $t('experience_page.cisco_issuer') }}</p>
+        <p class="cert-desc">{{ $t('experience_page.cisco_desc') }}</p>
+        <a class="card-link" href="/Sertifikat/Cisco_Networking_Essentials.jpg" target="_blank" rel="noopener noreferrer">
+          {{ $t('experience_page.cert_view') }}
+        </a>
+      </article>
+
+      <article class="cert-card" id="uk-tkj-certificate">
+        <h4 class="card-title sub">{{ $t('experience_page.uk_title') }}</h4>
+        <p class="issuer">{{ $t('experience_page.uk_issuer') }}</p>
+        <p class="cert-desc">{{ $t('experience_page.uk_desc') }}</p>
+        <div class="cert-links">
+          <a class="card-link" href="/Sertifikat/Sertifikat_UK_TKJ_SMK_Telkom.jpg" target="_blank" rel="noopener noreferrer">{{ $t('experience_page.cert_view') }}</a>
+          <a class="card-link" href="/Sertifikat/Sertifikat_UK_TKJ_Daftar_Kompetensi.jpg" target="_blank" rel="noopener noreferrer">{{ $t('experience_page.uk_list') }}</a>
+        </div>
+      </article>
+
       <article class="cert-card wide" id="teaching-assistant">
         <h4 class="card-title sub">{{ $t('experience_page.ta_title') }}</h4>
         <p class="issuer">{{ $t('experience_page.ta_period') }}</p>
