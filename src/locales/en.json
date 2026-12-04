@@ -136,7 +136,14 @@
     "ta_title": "Teaching Assistant",
     "ta_period": "Telkom University Jakarta • 4 Courses",
     "ta_desc": "More than an administrative role—proof of leadership, teaching ability, and mastery that goes beyond theory. Guiding dozens of students every semester demonstrates depth of knowledge and the ability to transfer expertise to others.",
-    "cert_view": "View Certificate"
+    "cert_view": "View Certificate",
+    "cisco_title": "Networking Essentials",
+    "cisco_issuer": "Cisco Networking Academy — SMK Telkom Makassar",
+    "cisco_desc": "Course completion certificate, 23 April 2022: LAN and Ethernet, DHCP, IPv4/IPv6 addressing, wireless configuration, basic network security, and Cisco IOS.",
+    "uk_title": "Competency Assessment — Computer and Network Engineering",
+    "uk_issuer": "SMK Telkom Makassar & CV. Smart Inovasi",
+    "uk_desc": "Network installation and configuration assignment, rated Very Competent (93.70), 17 May 2022.",
+    "uk_list": "Competency List"
   },
 
   "projects": {

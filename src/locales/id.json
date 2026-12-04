@@ -136,7 +136,14 @@
     "ta_title": "Asisten Praktikum / Teaching Assistant",
     "ta_period": "Telkom University Jakarta • 4 Mata Kuliah",
     "ta_desc": "Pengalaman Asisten Praktikum bukan sekadar peran administrasi—ini adalah bukti nyata dari kepemimpinan, kemampuan mengajar, dan penguasaan materi yang melampaui teori. Membimbing puluhan mahasiswa setiap semester membuktikan kedalaman pengetahuan dan kemampuan mentransfer expertise kepada orang lain.",
-    "cert_view": "Lihat Sertifikat"
+    "cert_view": "Lihat Sertifikat",
+    "cisco_title": "Networking Essentials",
+    "cisco_issuer": "Cisco Networking Academy — SMK Telkom Makassar",
+    "cisco_desc": "Sertifikat penyelesaian kursus, 23 April 2022: LAN dan Ethernet, DHCP, pengalamatan IPv4/IPv6, konfigurasi nirkabel, keamanan jaringan dasar, dan Cisco IOS.",
+    "uk_title": "Uji Kompetensi Keahlian — Teknik Komputer dan Jaringan",
+    "uk_issuer": "SMK Telkom Makassar & CV. Smart Inovasi",
+    "uk_desc": "Penugasan instalasi dan konfigurasi jaringan, predikat Sangat Kompeten (93,70), 17 Mei 2022.",
+    "uk_list": "Daftar Kompetensi"
   },
 
   "projects": {
