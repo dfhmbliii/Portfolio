@@ -130,6 +130,7 @@
       "pr_b2": "Managed the HIMSI social media account ({'@'}himsi_telujkt)."
     },
     "cert_section": "Certificates & Licenses",
+    "haki_title": "HAKI Certificate (JMT initial version)",
     "haki_issuer": "Ministry of Law and Human Rights of the Republic of Indonesia",
     "haki_desc": "The Copyright Certificate verifies the ability to develop innovative solutions addressing real-world problems.",
     "bnsp_desc": "The BNSP certification is an official credential validating System Analyst competence, earned through an in-depth analysis of the e-katering system covering requirements gathering, system design with UML, and business process modeling.",
@@ -230,16 +231,18 @@
         }
       },
       "project-jmt": {
-        "title": "Jakarta Metro Transit (JMT) Website",
-        "badge": "Full-Stack • IP Registered",
-        "subtitle": "Major coursework • Intellectual Property Protected",
+        "title": "JMT — Jakarta Metro Transit",
+        "badge": "Full-Stack • Multimodal Transit • HAKI (Initial Version)",
+        "subtitle": "Public transport information and ticketing platform for Jakarta",
         "points": {
-          "achievement": "HAKI Certificate (Recorded Work)",
-          "features": "Integrated transit map, ticket simulation",
-          "scope": "Public transit information platform"
+          "features": "Multimodal map for TransJakarta, KRL, MRT, LRT Jakarta, LRT Jabodebek, and airport rail",
+          "function": "Route search with transfers and walking first/last mile, fare matrix, ticket purchase, and QR tickets",
+          "tools": "Laravel 11, Inertia.js, Vue 3, Tailwind CSS, Leaflet; official GTFS, OSM geometry, and KRL GAPEKA 2026 schedules",
+          "result": "241 TransJakarta routes, 8,149 stops, and 694 route shapes imported; live vehicle feed refreshed every 10 seconds",
+          "certification": "The HAKI copyright certificate covers the initial version, not the current rebuild"
         },
         "certLinks": {
-          "haki": "HAKI Certificate"
+          "haki": "HAKI Certificate (initial version)"
         }
       },
       "project-ekatering": {

@@ -62,7 +62,7 @@
 
     <div class="cert-grid">
       <article class="cert-card" id="haki-certificate">
-        <h4 class="card-title sub">{{ $t('projects.items.project-jmt.title') }}</h4>
+        <h4 class="card-title sub">{{ $t('experience_page.haki_title') }}</h4>
         <p class="issuer">{{ $t('experience_page.haki_issuer') }}</p>
         <p class="cert-desc">{{ $t('experience_page.haki_desc') }}</p>
         <a class="card-link" href="/Sertifikat/Haki_compressed.pdf" target="_blank" rel="noopener noreferrer">
