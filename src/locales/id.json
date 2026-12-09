@@ -238,7 +238,7 @@
           "features": "Peta multimoda TransJakarta, KRL, MRT, LRT Jakarta, LRT Jabodebek, dan KA Bandara",
           "function": "Pencarian rute dengan transit dan jalan kaki first/last mile, matriks tarif, pembelian tiket, dan tiket QR",
           "tools": "Laravel 11, Inertia.js, Vue 3, Tailwind CSS, Leaflet; GTFS resmi, geometri OSM, dan jadwal KRL GAPEKA 2026",
-          "result": "241 rute TransJakarta, 8.149 halte, dan 694 shape rute terimpor; feed kendaraan live diperbarui tiap 10 detik",
+          "result": "241 rute TransJakarta, 8.149 halte, 694 shape; 267 line di peta; feed live tiap 10 detik; 37 test lulus (111 assertion)",
           "certification": "Sertifikat HAKI mencakup versi awal, bukan remake yang sekarang"
         },
         "certLinks": {
