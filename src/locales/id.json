@@ -130,6 +130,7 @@
       "pr_b2": "Mengelola akun sosial media HIMSI ({'@'}himsi_telujkt)."
     },
     "cert_section": "Sertifikat & Lisensi",
+    "haki_title": "Sertifikat HAKI (JMT versi awal)",
     "haki_issuer": "Kementerian Hukum dan HAM Republik Indonesia",
     "haki_desc": "Sertifikat Hak Cipta membuktikan kemampuan mengembangkan solusi inovatif untuk mengatasi masalah nyata.",
     "bnsp_desc": "Sertifikasi BNSP merupakan kredensial resmi yang memvalidasi kompetensi sebagai System Analyst. Diperoleh melalui analisis mendalam terhadap sistem e-katering, termasuk requirement gathering, system design dengan UML, dan business process modeling yang komprehensif.",
@@ -230,16 +231,18 @@
         }
       },
       "project-jmt": {
-        "title": "Website Jakarta Metro Transit (JMT)",
-        "badge": "Full-Stack • HAKI Certified",
-        "subtitle": "Project Tugas Besar • Intellectual Property Protected",
+        "title": "JMT — Jakarta Metro Transit",
+        "badge": "Full-Stack • Transit Multimoda • HAKI (Versi Awal)",
+        "subtitle": "Platform informasi dan tiket transportasi publik Jakarta",
         "points": {
-          "achievement": "Sertifikat HAKI (Surat Pencatatan Ciptaan)",
-          "features": "Peta transit terintegrasi, simulasi tiket",
-          "scope": "Platform informasi transportasi publik"
+          "features": "Peta multimoda TransJakarta, KRL, MRT, LRT Jakarta, LRT Jabodebek, dan KA Bandara",
+          "function": "Pencarian rute dengan transit dan jalan kaki first/last mile, matriks tarif, pembelian tiket, dan tiket QR",
+          "tools": "Laravel 11, Inertia.js, Vue 3, Tailwind CSS, Leaflet; GTFS resmi, geometri OSM, dan jadwal KRL GAPEKA 2026",
+          "result": "241 rute TransJakarta, 8.149 halte, dan 694 shape rute terimpor; feed kendaraan live diperbarui tiap 10 detik",
+          "certification": "Sertifikat HAKI mencakup versi awal, bukan remake yang sekarang"
         },
         "certLinks": {
-          "haki": "Sertifikat HAKI"
+          "haki": "Sertifikat HAKI (versi awal)"
         }
       },
       "project-ekatering": {
