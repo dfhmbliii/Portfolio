@@ -166,7 +166,7 @@ const projects = [
     titleKey: 'projects.items.project-jmt.title',
     badgeKey: 'projects.items.project-jmt.badge',
     subtitleKey: 'projects.items.project-jmt.subtitle',
-    image: '/Projects/Jmt-Map.png',
+    image: '/Projects/Jmt-Map.jpg',
     points: [
       { labelKey: 'features', valueKey: 'projects.items.project-jmt.points.features' },
       { labelKey: 'function', valueKey: 'projects.items.project-jmt.points.function' },
