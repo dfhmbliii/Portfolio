@@ -238,7 +238,7 @@
           "features": "Multimodal map for TransJakarta, KRL, MRT, LRT Jakarta, LRT Jabodebek, and airport rail",
           "function": "Route search with transfers and walking first/last mile, fare matrix, ticket purchase, and QR tickets",
           "tools": "Laravel 11, Inertia.js, Vue 3, Tailwind CSS, Leaflet; official GTFS, OSM geometry, and KRL GAPEKA 2026 schedules",
-          "result": "241 TransJakarta routes, 8,149 stops, and 694 route shapes imported; live vehicle feed refreshed every 10 seconds",
+          "result": "241 TransJakarta routes, 8,149 stops, 694 shapes; 267 lines mapped; live feed every 10 s; 37 tests passing (111 assertions)",
           "certification": "The HAKI copyright certificate covers the initial version, not the current rebuild"
         },
         "certLinks": {
