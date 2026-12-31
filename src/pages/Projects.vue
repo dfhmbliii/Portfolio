@@ -167,6 +167,8 @@ const projects = [
     badgeKey: 'projects.items.project-jmt.badge',
     subtitleKey: 'projects.items.project-jmt.subtitle',
     image: '/Projects/Jmt-Map.jpg',
+    link: 'https://github.com/dfhmbliii/JMT',
+    linkLabelKey: 'projects.viewRepo',
     points: [
       { labelKey: 'features', valueKey: 'projects.items.project-jmt.points.features' },
       { labelKey: 'function', valueKey: 'projects.items.project-jmt.points.function' },
